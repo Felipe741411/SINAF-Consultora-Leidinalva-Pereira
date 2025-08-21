@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>SINAF • Consultora RS Leidinalva Pereira</title>
+    <meta
+      name="description"
+      content="Faça sua cotação de Seguro de Vida em minutos. Coberturas essenciais, assistência 24h e pagamento facilitado. Fale com um consultor agora."
+    />
+    <meta name="theme-color" content="#0E3A2D" />
+    <style>
+      :root {
+        --brand: #0e3a2d;
+        --accent: #15a37d;
+        --text: #17202a;
+        --muted: #5b6b73;
+        --bg: #f9fdfc;
+        --card-bg: #ffffff;
+        --shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+        --radius: 12px;
+        --max-width: 1200px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu,
+          "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration: none;
+        transition: color 0.2s ease;
+      }
+      a:hover {
+        color: var(--brand);
+      }
+
+      img {
+        max-width: 100%;
+        display: block;
+        height: auto;
+      }
+
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: #fff;
+        border-bottom: 1px solid #e2e8e6;
+      }
+      .nav {
+        max-width: var(--max-width);
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 16px 24px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .brand .logo {
+        width: 44px;
+        height: 44px;
+        border-radius: 8px;
+        display: grid;
+        place-items: center;
+        background: var(--brand);
+        color: #fff;
+        font-weight: 700;
+        font-size: 1.2rem;
+      }
+      .brand strong {
+        color: var(--brand);
+        font-size: 1rem;
+        letter-spacing: 0.5px;
+      }
+
+      .links {
+        display: flex;
+        gap: 16px;
+        align-items: center;
+      }
+      .links a {
+        color: var(--muted);
+        font-weight: 600;
+      }
+      .links a:hover {
+        color: var(--brand);
+      }
+
+      .btn {
+        padding: 10px 16px;
+        border-radius: 999px;
+        background: var(--brand);
+        color: #fff;
+        font-weight: 600;
+        transition: background 0.2s ease;
+      }
+      .btn:hover {
+        background: #0b2f24;
+      }
+
+      .hero {
+        background: radial-gradient(
+            1000px 500px at 80% 0%,
+            #dff2ec,
+            transparent 60%
+          ),
+          #fff;
+        border-bottom: 1px solid #e2e8e6;
+      }
+      .hero .wrap {
+        max-width: var(--max-width);
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        /* Extra padding for hero to stand out */
+        padding: 80px 24px;
+        align-items: center;
+      }
+      .hero .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: #e4f3ed;
+        color: var(--brand);
+        padding: 6px 12px;
+        border-radius: 999px;
+        font-weight: 700;
+        font-size: 0.85rem;
+      }
+      .hero h1 {
+        margin-top: 16px;
+        margin-bottom: 16px;
+        font-size: clamp(2rem, 5vw, 3rem);
+        line-height: 1.15;
+        color: var(--brand);
+      }
+      .lead {
+        color: var(--muted);
+        max-width: 60ch;
+        font-size: 1.1rem;
+      }
+      .pills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 16px;
+      }
+      .pill {
+        background: #fff;
+        border: 1px solid #dbe8e1;
+        border-radius: 999px;
+        padding: 6px 12px;
+        font-size: 0.9rem;
+        color: var(--text);
+      }
+      .cta {
+        display: flex;
+        gap: 12px;
+        margin-top: 24px;
+      }
+      .cta .primary {
+        background: var(--accent);
+        color: var(--brand);
+        padding: 12px 20px;
+        border-radius: 8px;
+        font-weight: 700;
+        transition: background 0.2s ease;
+      }
+      .cta .primary:hover {
+        background: #12916b;
+      }
+      .cta .ghost {
+        background: #f1faf6;
+        color: var(--brand);
+        padding: 12px 20px;
+        border: 1px dashed #cfe8de;
+        border-radius: 8px;
+        font-weight: 700;
+        transition: background 0.2s ease;
+      }
+      .cta .ghost:hover {
+        background: #e7f6ef;
+      }
+      .disclaimer {
+        font-size: 0.8rem;
+        color: #667;
+        margin-top: 12px;
+      }
+
+      .hero-card {
+        background: var(--card-bg);
+        border: 1px solid #e2e8e6;
+        border-radius: var(--radius);
+        padding: 24px;
+        box-shadow: var(--shadow);
+      }
+      .hero-card h3 {
+        margin-top: 0;
+        margin-bottom: 8px;
+        font-size: 1.4rem;
+        color: var(--brand);
+      }
+      .small {
+        font-size: 0.9rem;
+      }
+
+      .row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+
+      .field {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+      label {
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: var(--muted);
+      }
+      input,
+      select,
+      textarea {
+        padding: 12px 14px;
+        border-radius: 8px;
+        border: 1px solid #cedfdb;
+        font-size: 1rem;
+      }
+      input:focus,
+      select:focus,
+      textarea:focus {
+        outline-color: var(--accent);
+      }
+
+      button.submit {
+        width: 100%;
+        padding: 14px 20px;
+        border-radius: 8px;
+        background: var(--brand);
+        color: #fff;
+        font-weight: 700;
+        border: none;
+        cursor: pointer;
+        transition: background 0.2s ease;
+      }
+      button.submit:hover {
+        background: #0b2f24;
+      }
+
+      /* Estrutura de container padrão */
+      .container {
+        max-width: var(--max-width);
+        margin: 0 auto;
+        /* Uniform vertical spacing across sections */
+        padding: 50px 24px;
+      }
+
+      .center {
+        text-align: center;
+      }
+
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+      .card {
+        background: var(--card-bg);
+        border: 1px solid #e2e8e6;
+        border-radius: var(--radius);
+        padding: 24px;
+        box-shadow: var(--shadow);
+      }
+      .icon {
+        width: 44px;
+        height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 10px;
+        background: #e4f3ed;
+        color: var(--brand);
+        font-size: 1.4rem;
+        font-weight: 700;
+        margin-bottom: 12px;
+      }
+      h2 {
+        font-size: 2rem;
+        margin-bottom: 16px;
+        color: var(--brand);
+      }
+      h3 {
+        font-size: 1.3rem;
+        margin-bottom: 8px;
+        color: var(--brand);
+      }
+      p {
+        margin-top: 0;
+        margin-bottom: 12px;
+      }
+
+      /* Plans e Steps */
+      .plans {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+      .chip {
+        display: inline-block;
+        font-size: 0.8rem;
+        border: 1px solid #cfe8de;
+        background: #f5fbf8;
+        padding: 4px 10px;
+        border-radius: 999px;
+        color: var(--brand);
+        margin-bottom: 8px;
+      }
+      .steps {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+      }
+      .num {
+        font-size: 1.6rem;
+        font-weight: 700;
+        color: var(--brand);
+        margin-bottom: 6px;
+      }
+
+      /* FAQ */
+      .faq .item {
+        border: 1px solid #e2e8e6;
+        border-radius: var(--radius);
+        background: var(--card-bg);
+        margin-bottom: 12px;
+      }
+      .faq summary {
+        padding: 14px 16px;
+        font-weight: 700;
+        color: var(--brand);
+        cursor: pointer;
+        border-bottom: 1px solid #eaeaea;
+        outline: none;
+      }
+      .faq .content {
+        padding: 0 16px 14px;
+        color: var(--text);
+      }
+
+      /* Sobre a consultora */
+      .sobre-pessoa .perfil {
+        display: flex;
+        align-items: center;
+        gap: 32px;
+        padding: 32px;
+        background: linear-gradient(135deg, #9df3d6, #aee8ff);
+        border-radius: var(--radius);
+        border: 1px solid #cfe8de;
+        box-shadow: var(--shadow);
+      }
+      .foto-redonda {
+        width: 180px;
+        height: 180px;
+        border-radius: 50%;
+        object-fit: cover;
+        object-position: center 20%;
+        border: 4px solid #fff;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+      .sobre-pessoa .info {
+        max-width: 600px;
+        color: var(--text);
+      }
+      #nome {
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: var(--brand);
+      }
+      #func {
+        font-size: 1rem;
+        color: var(--accent);
+        margin-bottom: 12px;
+      }
+
+      /* Rodapé */
+      footer {
+        background: var(--brand);
+        color: #e4f3ed;
+        padding: 40px 24px;
+      }
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 24px;
+        max-width: var(--max-width);
+        margin: 0 auto;
+      }
+      footer a {
+        color: #e4f3ed;
+        text-decoration: underline;
+      }
+      footer .logo {
+        background: #ffffff20;
+      }
+
+      /* Observações/Reembolsos section */
+      .observ-wrapper {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+      }
+      .observ-card {
+        background: linear-gradient(135deg, #f1dfc7, #ebd1af);
+        border: 2px solid #c9a77a;
+        border-radius: var(--radius);
+        padding: 24px;
+        text-align: center;
+        color: var(--brand);
+        box-shadow: var(--shadow);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+      .observ-card p {
+        margin: 0;
+        font-size: 1rem;
+        line-height: 1.5;
+      }
+      .observ-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+      }
+
+      /* Remove extra vertical padding from the reembolso (observ) section */
+      #observ .container {
+        padding-top: 0;
+        padding-bottom: 0;
+      }
+
+      /* Responsivo */
+      @media (max-width: 1024px) {
+        .hero .wrap {
+          grid-template-columns: 1fr;
+          text-align: center;
+        }
+        .hero-card {
+          margin-top: 40px;
+        }
+        .grid-3 {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .plans {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .steps {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .sobre-pessoa .perfil {
+          flex-direction: column;
+          align-items: center;
+          text-align: center;
+        }
+        .foto-redonda {
+          margin-bottom: 16px;
+          width: 160px;
+          height: 160px;
+        }
+        .footer-grid {
+          grid-template-columns: 1fr;
+          text-align: center;
+        }
+      }
+
+      @media (max-width: 640px) {
+        .grid-3,
+        .plans {
+          grid-template-columns: 1fr;
+        }
+        .steps {
+          grid-template-columns: 1fr;
+        }
+        .cta {
+          flex-direction: column;
+          align-items: stretch;
+        }
+        .cta a {
+          width: 100%;
+          text-align: center;
+        }
+        .row {
+          grid-template-columns: 1fr;
+        }
+        .foto-redonda {
+          width: 140px;
+          height: 140px;
+        }
+        .hero h1 {
+          font-size: 2rem;
+        }
+        h2 {
+          font-size: 1.6rem;
+        }
+        h3 {
+          font-size: 1.1rem;
+        }
+      }
+
+      @media (max-width: 700px) {
+        .grid-3,
+        .plans,
+        .steps,
+        .observ-wrapper {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      html,
+      body {
+        overflow-x: hidden;
+      }
+
+      * {
+        min-width: 0;
+        overflow-wrap: anywhere;
+      }
+
+      .container,
+      .wrap,
+      .grid-3,
+      .plans,
+      .steps,
+      .observ-wrapper {
+        max-width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav class="nav" aria-label="Principal">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">SF</div>
+          <div>
+            <strong>SINAF • Consultora RS Leidinalva Pereira</strong>
+          </div>
+        </div>
+        <div class="links">
+          <a class="btn" href="https://wa.me/5521981940432?text=Quero%20uma%20cota%C3%A7%C3%A3o%20do%20Seguro%20de%20Vida" target="_blank" rel="noopener">Falar no WhatsApp</a>
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero" role="banner">
+      <div class="wrap">
+        <div class="hero-text">
+          <span class="badge" aria-label="Atendimento humano"
+            >✅ Consultoria humana, sem enrolação</span
+          >
+          <h1>Seguro de Vida SINAF — Muito mais que assistência funerária</h1>
+          <p class="lead">
+            Garanta tranquilidade para você e sua família com coberturas
+            essenciais, assistência 24h e 7 dias por semana e pagamento
+            facilitado. Faça sua cotação sem compromisso e receba as opções
+            ideais para o seu perfil.
+          </p>
+          <div class="pills" aria-label="Diferenciais">
+            <span class="pill">Cobertura por morte natural e acidental</span>
+            <span class="pill">Invalidez por acidente (IPA)</span>
+            <span class="pill">Assistência funeral familiar</span>
+            <span class="pill">Sorteios mensais de R$ 10 mil</span>
+          </div>
+          <div class="cta">
+            <a class="primary" href="#cotacao">Fazer cotação agora</a>
+            <a class="ghost" href="#como-funciona">Como funciona</a>
+          </div>
+          <p class="disclaimer small">
+            *Conteúdo demonstrativo. Verifique condições gerais, critérios de
+            elegibilidade e carências no documento do produto.
+          </p>
+        </div>
+        <div class="hero-card" id="cotacao" aria-label="Formulário de cotação">
+          <h3>Receba sua cotação em até 5 minutos</h3>
+          <p class="small">
+            Preencha os dados e a consultora entrará em contato.
+          </p>
+          <form id="quoteForm" novalidate>
+            <div class="row">
+              <div class="field">
+                <label for="nome">Nome completo</label>
+                <input id="nome" name="nome" autocomplete="name" required placeholder="Seu Nome"/>
+              </div>
+              <div class="field">
+                <label for="telefone">WhatsApp</label>
+                <input id="telefone" name="telefone" inputmode="tel" autocomplete="tel" required placeholder="(21) 9 0000-0000"/>
+              </div>
+              <div class="field">
+                <label for="email">E-mail</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="voce@email.com"/>
+              </div>
+              <div class="field">
+                <label for="idade">Idade</label>
+                <select id="idade" name="idade" required>
+                  <option value="">Selecione</option>
+                  <option>18–30</option>
+                  <option>31–40</option>
+                  <option>41–50</option>
+                  <option>51–60</option>
+                  <option>61+</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="capitais">Capital segurado desejado</label>
+                <select id="capitais" name="capitais" required>
+                  <option value="">Selecione</option>
+                  <option>R$ 20.000</option>
+                  <option>R$ 50.000</option>
+                  <option>R$ 100.000</option>
+                  <option>R$ 200.000</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="cep">CEP</label>
+                <input
+                  id="cep"
+                  name="cep"
+                  inputmode="numeric"
+                  placeholder="00000-000"
+                />
+              </div>
+            </div>
+            <div class="field">
+              <label for="mensagem">Observações</label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                rows="3"
+                placeholder="Ex.: incluir cônjuge e 1 dependente"
+              ></textarea>
+            </div>
+            <div class="field">
+              <label class="small"
+                ><input type="checkbox" id="lgpd" name="lgpd" required />
+                Autorizo o contato para fins de cotação (LGPD).</label
+              >
+            </div>
+            <button class="submit" type="submit" aria-label="Enviar cotação">
+              Quero minha cotação
+            </button>
+            <p class="disclaimer small">
+              Se preferir, fale direto no WhatsApp:
+              <a
+                href="https://wa.me/5521981940432"
+                target="_blank"
+                rel="noopener"
+                >(21) 98194-0432</a
+              >
+            </p>
+            <p id="formMsg" class="small" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="beneficios">
+      <div class="container">
+        <h2 class="center">Por que escolher este seguro de vida?</h2>
+        <div class="grid-3 mt-18">
+          <div class="card">
+            <div class="icon" aria-hidden="true">🛡️</div>
+            <h3>Coberturas essenciais</h3>
+            <p>
+              Proteção para eventos de morte natural ou acidental, com opção de
+              invalidez permanente por acidente e assistência funeral familiar.
+            </p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">⚡</div>
+            <h3>Plano Completo</h3>
+            <p>
+              Registros em cartório, pagamento de taxas, tratamento e translado
+              de corpo; urna, ornamentação, capela, além de sepultamento ou
+              cremação.
+            </p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">💸</div>
+            <h3>Pagamento facilitado</h3>
+            <p>
+              Opções de cartão, boleto e débito. Planos acessíveis e sem
+              surpresas — você sabe exatamente o que está contratando.
+            </p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">🌎</div>
+            <h3>Cobertura Nacional</h3>
+            <p>
+              Removemos o corpo de qualquer lugar do território nacional para o
+              Rio de Janeiro. Sem custo adicional por distância.
+            </p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">🏷</div>
+            <h3>Exames com Desconto</h3>
+            <p>
+              Até 50% de desconto em exames laboratoriais e de imagem. Mais de
+              3000 tipos de exames disponíveis em 60 unidades da rede Bronstein.
+            </p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">💊</div>
+            <h3>Medicamentos com Descontos</h3>
+            <p>
+              Até 80% de desconto em medicamentos genéricos. Válido em mais de
+              35 mil farmácias da Epharma.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="planos" aria-labelledby="ttl-planos">
+      <div class="container">
+        <h2 id="ttl-planos" class="center">Planos sugeridos</h2>
+        <div class="plans mt-18">
+          <article class="card" aria-label="Plano Essencial">
+            <div class="chip">Especial</div>
+            <ul>
+              <li>Auxílio Emergencial</li>
+              <li>Urna funerária simples</li>
+              <li>Ornamentação</li>
+              <li>Uma coroa de flores</li>
+              <li>Translado</li>
+              <li>Locação de capela</li>
+              <li>Sepultura: cova simples ou gaveta</li>
+              <li>Registro de óbito</li>
+              <li>Taxas (sepultamento)</li>
+              <li>Reembolso</li>
+              <li>Importância Segurada: R$5.400,00*</li>
+            </ul>
+          </article>
+          <article class="card" aria-label="Plano Familiar">
+            <div class="chip">Superior</div>
+            <ul>
+              <li>Auxílio Emergencial</li>
+              <li>Urna funerária superior</li>
+              <li>Ornamentação</li>
+              <li>Tanatopraxia</li>
+              <li>Uma coroa de flores</li>
+              <li>Translado</li>
+              <li>Locação de capela</li>
+              <li>Sepultura: gaveta ou carneiro</li>
+              <li>Cremação</li>
+              <li>Registro de óbito</li>
+              <li>Taxas (sepultamento ou cremação)</li>
+              <li>Importância Segurada: R$6.440,00*</li>
+            </ul>
+          </article>
+          <article class="card" aria-label="Plano Ampliado">
+            <div class="chip">Luxo</div>
+            <ul>
+              <li>Auxílio Emergencial</li>
+              <li>Urna funerária luxo</li>
+              <li>Ornamentação</li>
+              <li>Tanatopraxia</li>
+              <li>Duas coroas de flores</li>
+              <li>Translado</li>
+              <li>Locação de capela</li>
+              <li>Sepultura: gaveta ou carneiro</li>
+              <li>Cremação</li>
+              <li>Registro de óbito</li>
+              <li>Taxas (sepultamento ou cremação)</li>
+              <li>Importância Segurada: R$8.200,00*</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="observ">
+      <div class="container observ-wrapper">
+        <div class="observ-card">
+          <p>
+            Reembolso de despesas com o funeral e translado, no caso de óbitos
+            ocorridos fora do território nacional, até o limite do Capital
+            Segurado para Assistência Funeral.
+          </p>
+        </div>
+        <div class="observ-card">
+          <p>
+            Reembolso de despesas com o funeral e translado, no caso de óbitos
+            ocorridos fora do território nacional, até o limite de 3 (três)
+            vezes o Capital Segurado para Assistência Funeral.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-funciona" aria-labelledby="ttl-como">
+      <div class="container">
+        <h2 id="ttl-como" class="center">Como funciona</h2>
+        <div class="steps mt-18">
+          <div class="card step">
+            <div class="num">1</div>
+            <h3>Entendimento</h3>
+            <p>Você informa idade, região e capital desejado.</p>
+          </div>
+          <div class="card step">
+            <div class="num">2</div>
+            <h3>Simulação</h3>
+            <p>Enviamos as opções com valores e coberturas.</p>
+          </div>
+          <div class="card step">
+            <div class="num">3</div>
+            <h3>Documentos</h3>
+            <p>Preenchemos a proposta de forma 100% guiada.</p>
+          </div>
+          <div class="card step">
+            <div class="num">4</div>
+            <h3>Ativação</h3>
+            <p>Confirmação e início de vigência conforme proposta.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="depoimentos" aria-labelledby="ttl-deps">
+      <div class="container">
+        <h2 id="ttl-deps" class="center">O que nossos clientes dizem</h2>
+        <div class="grid-3 mt-18">
+          <figure class="card">
+            <blockquote>
+              “Atendimento muito atencioso e proposta clara. Recomendo!”
+            </blockquote>
+            <figcaption class="small">— Maria S., Nova Iguaçu</figcaption>
+          </figure>
+          <figure class="card">
+            <blockquote>
+              “Processo rápido, sem burocracia e com preço acessível.”
+            </blockquote>
+            <figcaption class="small">— Carlos A., Duque de Caxias</figcaption>
+          </figure>
+          <figure class="card">
+            <blockquote>
+              “Pra mim fez sentido ter assistência familiar inclusa.”
+            </blockquote>
+            <figcaption class="small">— Jéssica R., RJ</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq" aria-labelledby="ttl-faq">
+      <div class="container">
+        <h2 id="ttl-faq" class="center">Dúvidas frequentes</h2>
+        <div class="mt-18 grid-3">
+          <details class="item">
+            <summary>Existe carência?</summary>
+            <div class="content">
+              <p>
+                Pode haver carência para morte natural, conforme as condições
+                gerais do produto. Para morte acidental, geralmente não há
+                carência após a vigência. Confira a proposta.
+              </p>
+            </div>
+          </details>
+          <details class="item">
+            <summary>Precisa fazer exame?</summary>
+            <div class="content">
+              <p>
+                Na maioria dos casos, não. A seguradora pode solicitar avaliação
+                conforme idade, capital e histórico declarado.
+              </p>
+            </div>
+          </details>
+          <details class="item">
+            <summary>O que é capital segurado?</summary>
+            <div class="content">
+              <p>
+                É o valor previsto em apólice para indenização em caso de
+                sinistro coberto, de acordo com os limites e exclusões do
+                contrato.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre-pessoa" class="sobre-pessoa">
+      <div class="container perfil">
+        <img
+          src="https://scontent.fqnv2-1.fna.fbcdn.net/v/t1.6435-9/90354610_220771912634313_2722523436143345664_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=RuA6FnxSqN8Q7kNvwEjbWCg&_nc_oc=AdkQNFdCOOjBxlCD6TLbsegHh_XGtNr_Dz1bd4mZ_U1xn5FbR4TUY76dEjhQWAf7yOBav6N1gKuly7PGDOsdN7i3&_nc_zt=23&_nc_ht=scontent.fqnv2-1.fna&_nc_gid=7OoWmzCaSfIRVz0Blce7jQ&oh=00_AfXlIRNUy5IsUG4eSracd3clSMKvAlSzBMDW39Gd2uXVRQ&oe=68CECB3F"
+          alt="Foto da consultora Leidinalva Pereira"
+          class="foto-redonda"
+          width="180"
+          height="180"
+        />
+        <div class="info">
+          <h3 id="nome">Leidinalva Pereira</h3>
+          <p id="func">Consultora Ouro</p>
+          <p>
+            Profissional experiente com 7 anos de atuação na SINAF, onde
+            desenvolveu habilidades excepcionais em atender e superar as
+            expectativas de mais de 1000 clientes. Com confiabilidade,
+            eficiência e um toque personalizado, conquistou a confiança e a
+            satisfação de seus clientes, tornando-se uma referência na área.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand">
+              <div class="logo" aria-hidden="true">SF</div>
+              <div>
+                <strong>SINAF Seguros</strong><br />
+                <span class="small">Atendimento: Seg–Sex, 9h às 18h</span>
+              </div>
+            </div>
+            <p class="small mt-12">
+              Endereço: Belford Roxo, RJ<br />
+              WhatsApp:
+              <a
+                href="https://wa.me/5521981940432"
+                target="_blank"
+                rel="noopener"
+                >(21) 98194-0432</a
+              ><br />
+              E-mail:
+              <a href="mailto:llopes@sinaf.com.br">llopes@sinaf.com.br</a>
+            </p>
+          </div>
+          <div>
+            <h4>Transparência</h4>
+            <p class="small">
+              Esta é uma página demonstrativa, criada para fins de estudo e
+              portfólio. Não representa o site oficial da SINAF.
+            </p>
+          </div>
+        </div>
+        <p class="small mt-18">
+          © <span id="year"></span> SINAF Seguros — Todos os direitos
+          reservados.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Inline JavaScript -->
+    <script>
+      // Google Tag Manager is loaded in the HTML. The loader script has been removed from here to avoid duplicate initialization.
+
+      // Wait until DOM is ready before running form logic
+      document.addEventListener("DOMContentLoaded", function () {
+        // Atualiza ano no rodapé
+        const yearEl = document.getElementById("year");
+        if (yearEl) {
+          yearEl.textContent = new Date().getFullYear();
+        }
+
+        const form = document.getElementById("quoteForm");
+        const msg = document.getElementById("formMsg");
+        // Reference to submit button to disable/re-enable on submission
+        const submitBtn = form?.querySelector('button[type="submit"]');
+
+        function encodeWhatsAppText(fields) {
+          const linhas = [
+            "Olá! Quero cotar Seguro de Vida.",
+            `Nome: ${fields.nome || "-"}`,
+            `WhatsApp: ${fields.telefone || "-"}`,
+            `E-mail: ${fields.email || "-"}`,
+            `Idade: ${fields.idade || "-"}`,
+            `Capital: ${fields.capitais || "-"}`,
+            `CEP: ${fields.cep || "-"}`,
+            `Obs.: ${fields.mensagem || "-"}`,
+          ];
+          return encodeURIComponent(linhas.join("\n"));
+        }
+
+        if (form && msg) {
+          form.addEventListener("submit", (e) => {
+            e.preventDefault();
+            msg.textContent = "";
+
+            // disable submit to avoid double submissions while validating
+            if (submitBtn) {
+              submitBtn.disabled = true;
+            }
+
+            const data = Object.fromEntries(new FormData(form).entries());
+            const lgpdOK = document.getElementById("lgpd")?.checked;
+
+            const faltando = [];
+            if (!data.nome?.trim()) faltando.push("nome");
+            if (!data.telefone?.trim()) faltando.push("telefone");
+            if (!data.idade?.trim()) faltando.push("idade");
+            if (!data.capitais?.trim()) faltando.push("capitais");
+            if (!lgpdOK) faltando.push("lgpd");
+
+            if (faltando.length) {
+              msg.textContent = "Por favor, preencha os campos obrigatórios.";
+              msg.style.color = "#D64545";
+              // foca no primeiro campo faltante
+              const idPrimeiro = faltando[0] === "lgpd" ? "lgpd" : faltando[0];
+              const el = document.getElementById(idPrimeiro);
+              if (el) {
+                // Scroll to the element smoothly and focus for accessibility
+                el.scrollIntoView({ behavior: "smooth", block: "center" });
+                el.focus();
+              }
+              // re-enable button since submission is aborted
+              if (submitBtn) {
+                submitBtn.disabled = false;
+              }
+              return;
+            }
+
+            const mensagem = encodeWhatsAppText(data);
+            const numeroWhatsApp = "5521981940432";
+            const url = `https://wa.me/${numeroWhatsApp}?text=${mensagem}`;
+
+            msg.textContent = "Redirecionando para o WhatsApp...";
+            msg.style.color = "#2BA84A";
+
+            window.location.href = url; // redireciona somente após validar
+          });
+        }
+      });
+    </script>
+  </body>
+</html>
